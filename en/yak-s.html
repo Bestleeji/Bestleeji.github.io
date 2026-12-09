@@ -20,9 +20,6 @@
         <li><a href="#about">About</a></li>
         <li><a href="#problem">Problem</a></li>
         <li><a href="#solution">Solution</a></li>
-        <li><a href="#business">Business</a></li>
-        <li><a href="#roadmap">Roadmap</a></li>
-        <li><a href="#team">Team</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -49,36 +46,20 @@
           </h1>
           <p class="hero__lead">
             Hello, I'm <strong>Ji-Hye Lee</strong>.<br>
-            I'm building <b>Yak-S</b>, an AI platform for exploring and interpreting classical Korean food texts.
+            I built <b>Yak-S</b>, an AI platform for exploring and interpreting classical Korean food texts.
             It explains hard-to-read old cookbooks in plain language and <b>always shows the original text and its source</b>.
           </p>
           <div class="hero__cta">
-            <a href="#solution" class="btn btn--primary">Explore Yak-S</a>
-            <a href="#demo" class="btn btn--ghost">Product preview →</a>
+            <a href="https://yak-s.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener">Try Yak-S ↗</a>
+            <a href="#solution" class="btn btn--ghost">Learn more →</a>
           </div>
         </div>
 
-        <!-- Product mockup -->
-        <div class="mock" aria-label="Example Yak-S screen">
-          <div class="mock__bar"><i></i><i></i><i></i><span>Yak-S</span></div>
-          <div class="mock__body">
-            <div class="mock__search">
-              <span id="heroTyping"></span><span class="caret">|</span>
-              <span class="mock__go">→</span>
-            </div>
-            <div class="mock__grid">
-              <div class="mock__card">
-                <p class="mock__label">Modern explanation</p>
-                <span class="sk"></span><span class="sk"></span><span class="sk sk--short"></span>
-              </div>
-              <div class="mock__card mock__card--src">
-                <p class="mock__label">Original & source</p>
-                <p class="mock__orig">原文</p>
-                <span class="sk sk--short"></span>
-              </div>
-            </div>
-          </div>
-        </div>
+        <!-- MVP screen -->
+        <a class="mock mock--shot" href="https://yak-s.vercel.app/" target="_blank" rel="noopener" aria-label="Open the Yak-S MVP (new window)">
+          <div class="mock__bar"><i></i><i></i><i></i><span>yak-s.vercel.app</span></div>
+          <img src="../images/yak-s-mvp.jpg" alt="Yak-S MVP home screen: searching Sikryo Chanyo by symptom or ingredient" width="1280" height="800">
+        </a>
       </div>
     </section>
 
@@ -205,23 +186,12 @@
         <article class="feature reveal"><span>🥕</span><h3>Ingredient mapping</h3><p>Connects traditional names to modern ingredients.</p></article>
       </div>
 
-      <!-- Demo -->
-      <div class="demo reveal" id="demo">
-        <div class="mock__bar"><i></i><i></i><i></i><span>Yak-S product preview</span></div>
-        <div class="demo__body">
-          <form class="demo__search" id="demoForm" autocomplete="off">
-            <input type="text" id="demoInput" placeholder="Ask about traditional texts" aria-label="Question">
-            <button type="submit" class="btn btn--primary">Ask</button>
-          </form>
-          <div class="demo__chips">
-            <button type="button" class="chip" data-q="What foods do traditional texts record for a sore throat?">What helps a sore throat?</button>
-            <button type="button" class="chip" data-q="Which body constitution is an Americano good for?">What if there's no source?</button>
-          </div>
-          <div class="demo__result" id="demoResult">
-            <p class="demo__empty">Tap an example question above to see how Yak-S structures its answers.</p>
-          </div>
-          <p class="demo__note">※ A UI prototype recreated from the example screens in our pitch deck. Real service data will be built with review by domain majors.</p>
-        </div>
+      <!-- MVP link -->
+      <div class="try reveal" id="try">
+        <p class="try__kicker">MVP is live</p>
+        <h3>Try it now</h3>
+        <p>Search all 412 entries in 45 chapters of <i>Sikryo Chanyo</i> by symptom or ingredient, and see the original Classical Chinese text, its source, and ingredients you can buy today. (The service is in Korean.)</p>
+        <a href="https://yak-s.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener">Try Yak-S ↗</a>
       </div>
 
       <p class="callout callout--center reveal">Not making you trust the AI, but <b>a structure that lets you verify the evidence yourself</b></p>
@@ -251,147 +221,20 @@
           <article class="feature reveal"><span>🛡</span><h3>Safety guidelines</h3><p>Educational and reference information, not treatment or prescription.</p></article>
         </div>
 
-        <div class="moat reveal">
-          <p class="moat__title">Core asset = the data we build</p>
-          <div class="moat__steps">
-            <span class="count" data-to="100">0</span><i>→</i>
-            <span class="count" data-to="1000">0</span><i>→</i>
-            <span class="count" data-to="10000">0</span><em>entries</em>
-          </div>
-          <p>The more it grows, the stronger the barrier to entry.</p>
-        </div>
+        <p class="callout callout--center reveal">🎯 Ultimate goal · An expert AI platform that makes traditional food knowledge easy to use today in <b>education, cooking and restaurants</b></p>
       </div>
-    </section>
-
-    <!-- ===== Business ===== -->
-    <section class="section" id="business">
-      <header class="section__head reveal">
-        <p class="section__kicker">04 · Scale-up</p>
-        <h2>Revenue model and go-to-market</h2>
-        <p class="section__desc">Early on, we focus less on many users and more on landing the first customer who actually pays.</p>
-      </header>
-
-      <div class="split">
-        <div class="plans">
-          <article class="plan reveal">
-            <p class="plan__tag">Professional subscription</p>
-            <h3>Yak-S Professional</h3>
-            <ul>
-              <li>Expert search with original vs. modern comparison</li>
-              <li>Source checking, saved searches and report export</li>
-            </ul>
-            <p class="plan__price">₩9,900–19,900 / month <small>(hypothesis)</small></p>
-          </article>
-          <article class="plan plan--edu reveal">
-            <p class="plan__tag">Institutional license</p>
-            <h3>Yak-S EDU</h3>
-            <ul>
-              <li>Adoption by department or course</li>
-              <li>Pilot with 20–30 students</li>
-              <li>Semester-based group license</li>
-            </ul>
-          </article>
-        </div>
-        <ol class="gtm reveal">
-          <li><b>Validation market</b> <small>Professors · students · alumni</small><span>Validate product value through real use</span></li>
-          <li><b>Early paid market</b> <small>Dietitians · chefs · restaurant owners</small><span>Solve real information-search problems for practitioners</span></li>
-          <li><b>Institutional expansion</b> <small>Universities · lifelong-learning centers</small><span>Expand as a curriculum aid with group licenses</span></li>
-          <li class="gtm__goal">Initial goal · 1 paying customer / 1 pilot institution</li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ===== Roadmap & KPI ===== -->
-    <section class="section section--tint" id="roadmap">
-      <div class="wrap">
-        <header class="section__head reveal">
-          <p class="section__kicker">05 · Roadmap</p>
-          <h2>Execution roadmap and key KPIs</h2>
-          <p class="section__desc">We prioritize fast validation over a finished product, building data and customers together.</p>
-        </header>
-
-        <ol class="timeline reveal">
-          <li><span>Months 0–2</span><b>Problem interviews / define core customers</b></li>
-          <li><span>Months 3–4</span><b>Build MVP on Sikryo Chanyo</b></li>
-          <li><span>Months 5–6</span><b>User testing / improve features</b></li>
-          <li><span>Months 7–9</span><b>Validate paid conversion / first customer</b></li>
-          <li><span>Months 10–12</span><b>Institutional pilot / expand service</b></li>
-        </ol>
-
-        <h3 class="sub reveal">Key KPIs <small>(12-month goals)</small></h3>
-        <div class="kpis">
-          <div class="kpi reveal"><p>Customer interviews</p><b><span class="count" data-to="30">0</span>+</b></div>
-          <div class="kpi reveal"><p>MVP users</p><b><span class="count" data-to="10">0</span>+</b></div>
-          <div class="kpi reveal"><p>Confirmed same problem</p><b><span class="count" data-to="10">0</span>+</b></div>
-          <div class="kpi reveal"><p>Willing to pay</p><b><span class="count" data-to="3">0</span>+</b></div>
-          <div class="kpi kpi--key reveal"><p>First paying customer</p><b><span class="count" data-to="1">0</span></b></div>
-          <div class="kpi kpi--key reveal"><p>Pilot institution</p><b><span class="count" data-to="1">0</span></b></div>
-        </div>
-
-        <div class="split split--chart">
-          <div class="chart reveal">
-            <h3 class="sub">Data growth plan</h3>
-            <svg viewBox="0 0 420 200" id="growthChart" role="img" aria-label="Data growth plan: 30 entries at 2 months, 100 at 4 months, 500 at 8 months, 1,000 at 12 months">
-              <line class="chart__axis" x1="30" y1="170" x2="400" y2="170"/>
-              <polyline class="chart__line" id="growthLine" points=""/>
-              <g id="growthDots"></g>
-            </svg>
-          </div>
-          <p class="callout reveal">The key to validation: not a service people use a lot, but <b>one with confirmed repeat use and willingness to pay</b></p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Team & Activities ===== -->
-    <section class="section" id="team">
-      <header class="section__head reveal">
-        <p class="section__kicker">06 · Team</p>
-        <h2>Why this team can do it</h2>
-        <p class="section__desc">Yak-S isn't an AI built to follow a trend. It's a practical product born from a problem the founder faced firsthand.</p>
-      </header>
-
-      <div class="team">
-        <article class="member member--lead reveal">
-          <div class="member__avatar">J</div>
-          <h3>Ji-Hye Lee <small>Founder</small></h3>
-          <p>PM / Domain standards / Customer validation</p>
-        </article>
-        <article class="member reveal">
-          <div class="member__avatar">T</div>
-          <h3>Yunwoo Hwang · Buryeon Jin <small>Team members</small></h3>
-          <p>Classical text data cleaning and review</p>
-        </article>
-        <article class="member reveal">
-          <div class="member__avatar">&lt;/&gt;</div>
-          <h3>Seunghee Park <small>Tech partner</small></h3>
-          <p>RAG and web MVP development</p>
-        </article>
-      </div>
-
-      <h3 class="sub reveal">A year of preparation <small>Yakseon-GPT activities and results, Yak-S pre-research</small></h3>
-      <ol class="activity reveal">
-        <li><time>2026.03.21</time>Classical cookbook research</li>
-        <li><time>2026.04.18</time>Classical cookbook research</li>
-        <li><time>2026.05.02</time>Meeting with Yakseon faculty advisor</li>
-        <li class="is-star"><time>2026.05.08</time>Practical results</li>
-        <li><time>2026.05.23</time>Classical cookbook research</li>
-        <li class="is-star"><time>2026.06.13</time>Practical results</li>
-        <li><time>2026.08.27</time>Yak-S pre-research</li>
-        <li><time>2026.09.14</time>Yak-S pre-research</li>
-      </ol>
-
-      <p class="callout callout--center reveal">🎯 Ultimate goal · An expert AI platform that makes traditional food knowledge easy to use today in <b>education, cooking and restaurants</b></p>
     </section>
 
     <!-- ===== Contact ===== -->
     <section class="section contact" id="contact">
       <header class="section__head reveal">
         <p class="section__kicker">Contact</p>
-        <h2>Help us validate</h2>
-        <p class="section__desc">We welcome dietitians, chefs, restaurant owners, and Yakseon professors, students and alumni to join interviews and MVP testing.</p>
+        <h2>Try it and tell us what you think</h2>
+        <p class="section__desc">We'd love to hear from people who have tried the Yak-S MVP, and from dietitians, chefs, restaurant owners, and Yakseon professors, students and alumni interested in working together.</p>
       </header>
       <div class="contact__links reveal">
         <a class="btn btn--primary" href="mailto:bestleeji@gmail.com">✉ bestleeji@gmail.com</a>
+        <a class="btn btn--ghost" href="https://yak-s.vercel.app/" target="_blank" rel="noopener">Try Yak-S ↗</a>
         <a class="btn btn--ghost" href="https://github.com/bestleeji-spec" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>

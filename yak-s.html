@@ -20,9 +20,6 @@
         <li><a href="#about">소개</a></li>
         <li><a href="#problem">문제</a></li>
         <li><a href="#solution">솔루션</a></li>
-        <li><a href="#business">사업모델</a></li>
-        <li><a href="#roadmap">로드맵</a></li>
-        <li><a href="#team">팀</a></li>
         <li><a href="#contact">연락</a></li>
       </ul>
     </nav>
@@ -50,35 +47,19 @@
           <p class="hero__lead">
             안녕하세요, <strong>이지혜</strong>입니다.<br>
             어려운 옛 음식책을 쉽게 풀어주고, <b>원문과 출처까지 함께 보여주는</b>
-            전통 식생활 고문헌 탐색·해석 AI 플랫폼 <b>Yak-S</b>를 만들고 있습니다.
+            전통 식생활 고문헌 탐색·해석 AI 플랫폼 <b>Yak-S</b>를 만들었습니다.<br>지금 MVP를 직접 사용해 보실 수 있습니다.
           </p>
           <div class="hero__cta">
-            <a href="#solution" class="btn btn--primary">Yak-S 살펴보기</a>
-            <a href="#demo" class="btn btn--ghost">화면 미리보기 →</a>
+            <a href="https://yak-s.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener">Yak-S 사용해 보기 ↗</a>
+            <a href="#solution" class="btn btn--ghost">자세히 보기 →</a>
           </div>
         </div>
 
-        <!-- 서비스 화면 목업 -->
-        <div class="mock" aria-label="Yak-S 서비스 화면 예시">
-          <div class="mock__bar"><i></i><i></i><i></i><span>Yak-S</span></div>
-          <div class="mock__body">
-            <div class="mock__search">
-              <span id="heroTyping"></span><span class="caret">|</span>
-              <span class="mock__go">→</span>
-            </div>
-            <div class="mock__grid">
-              <div class="mock__card">
-                <p class="mock__label">현대어 풀이</p>
-                <span class="sk"></span><span class="sk"></span><span class="sk sk--short"></span>
-              </div>
-              <div class="mock__card mock__card--src">
-                <p class="mock__label">원문 및 출처</p>
-                <p class="mock__orig">原文</p>
-                <span class="sk sk--short"></span>
-              </div>
-            </div>
-          </div>
-        </div>
+        <!-- MVP 화면 -->
+        <a class="mock mock--shot" href="https://yak-s.vercel.app/" target="_blank" rel="noopener" aria-label="Yak-S MVP 열기 (새 창)">
+          <div class="mock__bar"><i></i><i></i><i></i><span>yak-s.vercel.app</span></div>
+          <img src="images/yak-s-mvp.jpg" alt="Yak-S MVP 첫 화면: 증상이나 식재료로 『식료찬요』를 검색하는 화면" width="1280" height="800">
+        </a>
       </div>
     </section>
 
@@ -206,23 +187,12 @@
         <article class="feature reveal"><span>🥕</span><h3>식재료 매핑</h3><p>전통 명칭을 현대 식재료와 연결합니다.</p></article>
       </div>
 
-      <!-- 데모 -->
-      <div class="demo reveal" id="demo">
-        <div class="mock__bar"><i></i><i></i><i></i><span>Yak-S 화면 미리보기</span></div>
-        <div class="demo__body">
-          <form class="demo__search" id="demoForm" autocomplete="off">
-            <input type="text" id="demoInput" placeholder="전통 문헌에 대해 질문해 보세요" aria-label="질문">
-            <button type="submit" class="btn btn--primary">질문</button>
-          </form>
-          <div class="demo__chips">
-            <button type="button" class="chip" data-q="목이 불편할 때 전통 문헌에는 어떤 음식이 기록되어 있나요?">목이 불편할 때 어떤 음식이?</button>
-            <button type="button" class="chip" data-q="아메리카노는 어떤 체질에 좋나요?">근거가 없는 질문이라면?</button>
-          </div>
-          <div class="demo__result" id="demoResult">
-            <p class="demo__empty">위의 예시 질문을 눌러 Yak-S의 답변 구조를 확인해 보세요.</p>
-          </div>
-          <p class="demo__note">※ 발표자료의 예시 화면을 재구성한 UI 프로토타입입니다. 실제 서비스 데이터는 전공자 검수를 거쳐 구축됩니다.</p>
-        </div>
+      <!-- MVP 안내 -->
+      <div class="try reveal" id="try">
+        <p class="try__kicker">MVP 공개</p>
+        <h3>지금 바로 사용해 보세요</h3>
+        <p>『식료찬요』 45문 412조문을 증상이나 식재료로 검색하고, 한자 원문·출처와 지금 구할 수 있는 식재료를 함께 확인할 수 있습니다.</p>
+        <a href="https://yak-s.vercel.app/" class="btn btn--primary" target="_blank" rel="noopener">Yak-S 사용해 보기 ↗</a>
       </div>
 
       <p class="callout callout--center reveal">AI의 답을 믿게 만드는 것이 아니라, <b>사용자가 근거를 직접 확인하게 만드는 구조</b></p>
@@ -252,147 +222,20 @@
           <article class="feature reveal"><span>🛡</span><h3>안전 가이드라인</h3><p>치료·처방이 아닌 교육·참고 중심 정보를 제공합니다.</p></article>
         </div>
 
-        <div class="moat reveal">
-          <p class="moat__title">핵심 자산 = 구축된 데이터</p>
-          <div class="moat__steps">
-            <span class="count" data-to="100">0</span><i>→</i>
-            <span class="count" data-to="1000">0</span><i>→</i>
-            <span class="count" data-to="10000">0</span><em>건</em>
-          </div>
-          <p>축적될수록 강력한 진입장벽이 형성됩니다.</p>
-        </div>
+        <p class="callout callout--center reveal">🎯 최종 목표 · 전통 식생활 지식을 오늘날 <b>교육과 조리, 외식 현장</b>에서 쉽게 활용할 수 있는 전문 AI 플랫폼 구축</p>
       </div>
-    </section>
-
-    <!-- ===== 사업모델 ===== -->
-    <section class="section" id="business">
-      <header class="section__head reveal">
-        <p class="section__kicker">04 · Scale-up</p>
-        <h2>수익모델과 시장진입 전략</h2>
-        <p class="section__desc">초기에는 많은 고객보다, 실제로 비용을 지불하는 첫 고객을 만드는 데 집중합니다.</p>
-      </header>
-
-      <div class="split">
-        <div class="plans">
-          <article class="plan reveal">
-            <p class="plan__tag">전문가 구독형</p>
-            <h3>Yak-S Professional</h3>
-            <ul>
-              <li>전문 검색 및 원문·현대어 비교</li>
-              <li>출처 확인 및 검색 저장, 리포트 추출</li>
-            </ul>
-            <p class="plan__price">월 9,900–19,900원 <small>(가설)</small></p>
-          </article>
-          <article class="plan plan--edu reveal">
-            <p class="plan__tag">교육기관 라이선스</p>
-            <h3>Yak-S EDU</h3>
-            <ul>
-              <li>학과·강좌 단위 도입</li>
-              <li>학생 20–30명 대상 파일럿 운영</li>
-              <li>학기 기반 단체 사용권 계약</li>
-            </ul>
-          </article>
-        </div>
-        <ol class="gtm reveal">
-          <li><b>검증시장</b> <small>교수 · 학생 · 졸업생</small><span>실제 사용으로 제품 가치 및 유용성 검증</span></li>
-          <li><b>초기 유료시장</b> <small>영양사 · 조리사 · 식당운영자</small><span>현업 전문가의 실질적 정보 탐색 문제 해결</span></li>
-          <li><b>기관 확장</b> <small>대학 · 평생교육기관</small><span>정규 교육과정 보조 도구 및 단체 라이선스 확장</span></li>
-          <li class="gtm__goal">초기 목표 · 첫 유료고객 1명 / 파일럿 기관 1곳 확보</li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ===== 로드맵 & KPI ===== -->
-    <section class="section section--tint" id="roadmap">
-      <div class="wrap">
-        <header class="section__head reveal">
-          <p class="section__kicker">05 · Roadmap</p>
-          <h2>실행 로드맵 및 핵심 KPI</h2>
-          <p class="section__desc">완성형 서비스보다 빠른 검증을 우선하며, 데이터와 고객을 함께 축적합니다.</p>
-        </header>
-
-        <ol class="timeline reveal">
-          <li><span>0–2개월</span><b>문제 인터뷰 / 핵심고객 정의</b></li>
-          <li><span>3–4개월</span><b>식료찬요 기반 MVP 개발</b></li>
-          <li><span>5–6개월</span><b>사용자 테스트 / 기능 고도화</b></li>
-          <li><span>7–9개월</span><b>유료전환 검증 / 첫 고객 확보</b></li>
-          <li><span>10–12개월</span><b>교육기관 파일럿 / 서비스 확장</b></li>
-        </ol>
-
-        <h3 class="sub reveal">핵심 KPI <small>(12개월 목표)</small></h3>
-        <div class="kpis">
-          <div class="kpi reveal"><p>고객 인터뷰</p><b><span class="count" data-to="30">0</span>명+</b></div>
-          <div class="kpi reveal"><p>MVP 사용자</p><b><span class="count" data-to="10">0</span>명+</b></div>
-          <div class="kpi reveal"><p>동일 문제 확인</p><b><span class="count" data-to="10">0</span>명+</b></div>
-          <div class="kpi reveal"><p>유료사용 의향</p><b><span class="count" data-to="3">0</span>명+</b></div>
-          <div class="kpi kpi--key reveal"><p>첫 유료고객</p><b><span class="count" data-to="1">0</span>명</b></div>
-          <div class="kpi kpi--key reveal"><p>파일럿 기관</p><b><span class="count" data-to="1">0</span>곳</b></div>
-        </div>
-
-        <div class="split split--chart">
-          <div class="chart reveal">
-            <h3 class="sub">데이터 성장 계획</h3>
-            <svg viewBox="0 0 420 200" id="growthChart" role="img" aria-label="데이터 성장 계획: 2개월 30건, 4개월 100건, 8개월 500건, 12개월 1000건">
-              <line class="chart__axis" x1="30" y1="170" x2="400" y2="170"/>
-              <polyline class="chart__line" id="growthLine" points=""/>
-              <g id="growthDots"></g>
-            </svg>
-          </div>
-          <p class="callout reveal">검증의 핵심: 많이 쓰는 서비스가 아니라, <b>반복 사용과 지불 의사가 확인되는 서비스</b> 구축</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== 팀 & 활동 ===== -->
-    <section class="section" id="team">
-      <header class="section__head reveal">
-        <p class="section__kicker">06 · Team</p>
-        <h2>왜 이 팀이 해낼 수 있는가?</h2>
-        <p class="section__desc">Yak-S는 시장 유행을 따라 만든 AI가 아니라, 창업자가 직접 겪은 문제에서 출발한 실전형 아이템입니다.</p>
-      </header>
-
-      <div class="team">
-        <article class="member member--lead reveal">
-          <div class="member__avatar">이</div>
-          <h3>이지혜 <small>대표</small></h3>
-          <p>PM / 도메인 기준 수립 / 고객검증</p>
-        </article>
-        <article class="member reveal">
-          <div class="member__avatar">팀</div>
-          <h3>황윤우 · 진부련 <small>팀원</small></h3>
-          <p>고문헌 데이터 정제, 검수</p>
-        </article>
-        <article class="member reveal">
-          <div class="member__avatar">&lt;/&gt;</div>
-          <h3>박승희 <small>기술 파트너</small></h3>
-          <p>RAG, 웹 MVP 구현</p>
-        </article>
-      </div>
-
-      <h3 class="sub reveal">1년간의 준비 활동 <small>약선-GPT 활동 및 성과, Yak-S 사전조사</small></h3>
-      <ol class="activity reveal">
-        <li><time>2026.03.21</time>고조리서 연구활동</li>
-        <li><time>2026.04.18</time>고조리서 연구활동</li>
-        <li><time>2026.05.02</time>약선학과 지도교수 면담</li>
-        <li class="is-star"><time>2026.05.08</time>실무 성과</li>
-        <li><time>2026.05.23</time>고조리서 연구활동</li>
-        <li class="is-star"><time>2026.06.13</time>실무 성과</li>
-        <li><time>2026.08.27</time>Yak-S 사전조사 진행</li>
-        <li><time>2026.09.14</time>Yak-S 사전조사 진행</li>
-      </ol>
-
-      <p class="callout callout--center reveal">🎯 최종 목표 · 전통 식생활 지식을 오늘날 <b>교육과 조리, 외식 현장</b>에서 쉽게 활용할 수 있는 전문 AI 플랫폼 구축</p>
     </section>
 
     <!-- ===== 연락 ===== -->
     <section class="section contact" id="contact">
       <header class="section__head reveal">
         <p class="section__kicker">Contact</p>
-        <h2>함께 검증해 주세요</h2>
-        <p class="section__desc">영양사, 조리사, 식당운영자, 약선 관련 교수·학생·졸업생의 인터뷰와 MVP 테스트 참여를 기다립니다.</p>
+        <h2>사용해 보시고 의견을 들려주세요</h2>
+        <p class="section__desc">Yak-S MVP를 써 보신 소감, 영양사·조리사·식당운영자·약선 관련 교수·학생·졸업생의 의견과 협업 제안을 기다립니다.</p>
       </header>
       <div class="contact__links reveal">
         <a class="btn btn--primary" href="mailto:bestleeji@gmail.com">✉ bestleeji@gmail.com</a>
+        <a class="btn btn--ghost" href="https://yak-s.vercel.app/" target="_blank" rel="noopener">Yak-S 사용해 보기 ↗</a>
         <a class="btn btn--ghost" href="https://github.com/bestleeji-spec" target="_blank" rel="noopener">GitHub</a>
       </div>
     </section>

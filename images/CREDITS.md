@@ -11,3 +11,4 @@
 | sewing.jpg | https://pixabay.com/photos/sew-handwork-sewing-machine-needle-8353303/ |
 | fabric.jpg | https://pixabay.com/photos/flower-texture-pattern-fabric-2684651/ |
 | mountain.jpg | https://pixabay.com/photos/mt-seolark-mountain-rock-nature-958642/ |
+| yak-s-mvp.jpg | 직접 찍은 Yak-S MVP(https://yak-s.vercel.app/) 첫 화면 캡처 (Pixabay 이미지 아님) |
